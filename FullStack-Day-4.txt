@@ -1,0 +1,58 @@
+Day 4:
+========
+
+1) Dictionary Data Type
+===============================
+A dictionary is a mutable, unordered collection of key–value pairs. Keys must be unique and immutable (str, int, tuple). Values can be any type. Defined using {key: value}.
+
+Example:
+student = {"name": "Nikhil", "age": 22}
+print(student["name"])
+
+
+2) Dictionary Properties
+=================================
+Unordered (Python 3.7+ maintains insertion order, but conceptually unordered)
+Mutable — can add, update, delete items
+Key–Value Mapping
+Keys must be unique
+Fast lookup using keys
+
+Example:
+d = {"a": 10, "b": 20}
+# d["a"] = 15  ✔ updates value
+
+
+3) Dictionary Operations & Methods
+==========================================
+Common operations:
+Access → d["key"]
+Add → d["new"] = value
+Delete → del d["key"]
+Useful methods:
+keys(), values(), items()
+get(), update(), pop(), clear()
+
+Example:
+d = {"x": 1}
+d.update({"y": 2})
+print(d.items())  # dict_items([('x',1),('y',2)])
+
+
+4) Bytes Data Type
+===========================
+bytes represents an immutable sequence of integers (0–255). Often used for binary data, images, network communication.
+
+Example:
+b = bytes([65, 66, 67])
+print(b)  # b'ABC'
+
+
+5) Bytearray Data Type
+==============================
+bytearray is similar to bytes but mutable, meaning values can be changed. Useful when modifying binary data.
+
+Example:
+ba = bytearray([65, 66, 67])
+ba[0] = 90
+print(ba)  # bytearray(b'ZBC')
